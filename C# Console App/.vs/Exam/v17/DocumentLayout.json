@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\D\\Projects\\Console Projects\\Examination-System\\C# Console App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{263399E4-F1E5-41CA-BE69-9BF7165C6364}|Exam.csproj|c:\\d\\projects\\console projects\\examination-system\\c# console app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263399E4-F1E5-41CA-BE69-9BF7165C6364}|Exam.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263399E4-F1E5-41CA-BE69-9BF7165C6364}|Exam.csproj|c:\\d\\projects\\console projects\\examination-system\\c# console app\\practical.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263399E4-F1E5-41CA-BE69-9BF7165C6364}|Exam.csproj|solutionrelative:practical.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263399E4-F1E5-41CA-BE69-9BF7165C6364}|Exam.csproj|c:\\d\\projects\\console projects\\examination-system\\c# console app\\final.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263399E4-F1E5-41CA-BE69-9BF7165C6364}|Exam.csproj|solutionrelative:final.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263399E4-F1E5-41CA-BE69-9BF7165C6364}|Exam.csproj|c:\\d\\projects\\console projects\\examination-system\\c# console app\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263399E4-F1E5-41CA-BE69-9BF7165C6364}|Exam.csproj|solutionrelative:exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263399E4-F1E5-41CA-BE69-9BF7165C6364}|Exam.csproj|c:\\d\\projects\\console projects\\examination-system\\c# console app\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263399E4-F1E5-41CA-BE69-9BF7165C6364}|Exam.csproj|solutionrelative:question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263399E4-F1E5-41CA-BE69-9BF7165C6364}|Exam.csproj|c:\\d\\projects\\console projects\\examination-system\\c# console app\\trueorfalse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263399E4-F1E5-41CA-BE69-9BF7165C6364}|Exam.csproj|solutionrelative:trueorfalse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263399E4-F1E5-41CA-BE69-9BF7165C6364}|Exam.csproj|c:\\d\\projects\\console projects\\examination-system\\c# console app\\answer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263399E4-F1E5-41CA-BE69-9BF7165C6364}|Exam.csproj|solutionrelative:answer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263399E4-F1E5-41CA-BE69-9BF7165C6364}|Exam.csproj|c:\\d\\projects\\console projects\\examination-system\\c# console app\\mcq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263399E4-F1E5-41CA-BE69-9BF7165C6364}|Exam.csproj|solutionrelative:mcq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263399E4-F1E5-41CA-BE69-9BF7165C6364}|Exam.csproj|c:\\d\\projects\\console projects\\examination-system\\c# console app\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263399E4-F1E5-41CA-BE69-9BF7165C6364}|Exam.csproj|solutionrelative:subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 274,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Answer.cs",
+              "DocumentMoniker": "C:\\D\\Projects\\Console Projects\\Examination-System\\C# Console App\\Answer.cs",
+              "RelativeDocumentMoniker": "Answer.cs",
+              "ToolTip": "C:\\D\\Projects\\Console Projects\\Examination-System\\C# Console App\\Answer.cs",
+              "RelativeToolTip": "Answer.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T11:20:47.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Practical.cs",
+              "DocumentMoniker": "C:\\D\\Projects\\Console Projects\\Examination-System\\C# Console App\\Practical.cs",
+              "RelativeDocumentMoniker": "Practical.cs",
+              "ToolTip": "C:\\D\\Projects\\Console Projects\\Examination-System\\C# Console App\\Practical.cs",
+              "RelativeToolTip": "Practical.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T11:05:33.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Final.cs",
+              "DocumentMoniker": "C:\\D\\Projects\\Console Projects\\Examination-System\\C# Console App\\Final.cs",
+              "RelativeDocumentMoniker": "Final.cs",
+              "ToolTip": "C:\\D\\Projects\\Console Projects\\Examination-System\\C# Console App\\Final.cs",
+              "RelativeToolTip": "Final.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T11:04:58.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Exam.cs",
+              "DocumentMoniker": "C:\\D\\Projects\\Console Projects\\Examination-System\\C# Console App\\Exam.cs",
+              "RelativeDocumentMoniker": "Exam.cs",
+              "ToolTip": "C:\\D\\Projects\\Console Projects\\Examination-System\\C# Console App\\Exam.cs",
+              "RelativeToolTip": "Exam.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T11:04:24.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "C:\\D\\Projects\\Console Projects\\Examination-System\\C# Console App\\Subject.cs",
+              "RelativeDocumentMoniker": "Subject.cs",
+              "ToolTip": "C:\\D\\Projects\\Console Projects\\Examination-System\\C# Console App\\Subject.cs",
+              "RelativeToolTip": "Subject.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T11:27:52.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\D\\Projects\\Console Projects\\Examination-System\\C# Console App\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\D\\Projects\\Console Projects\\Examination-System\\C# Console App\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T11:03:10.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TrueOrFalse.cs",
+              "DocumentMoniker": "C:\\D\\Projects\\Console Projects\\Examination-System\\C# Console App\\TrueOrFalse.cs",
+              "RelativeDocumentMoniker": "TrueOrFalse.cs",
+              "ToolTip": "C:\\D\\Projects\\Console Projects\\Examination-System\\C# Console App\\TrueOrFalse.cs",
+              "RelativeToolTip": "TrueOrFalse.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T11:11:39.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MCQ.cs",
+              "DocumentMoniker": "C:\\D\\Projects\\Console Projects\\Examination-System\\C# Console App\\MCQ.cs",
+              "RelativeDocumentMoniker": "MCQ.cs",
+              "ToolTip": "C:\\D\\Projects\\Console Projects\\Examination-System\\C# Console App\\MCQ.cs",
+              "RelativeToolTip": "MCQ.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T11:11:57.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Question.cs",
+              "DocumentMoniker": "C:\\D\\Projects\\Console Projects\\Examination-System\\C# Console App\\Question.cs",
+              "RelativeDocumentMoniker": "Question.cs",
+              "ToolTip": "C:\\D\\Projects\\Console Projects\\Examination-System\\C# Console App\\Question.cs",
+              "RelativeToolTip": "Question.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAwwG8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T11:10:13.214Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
